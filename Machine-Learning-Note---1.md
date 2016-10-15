@@ -1,4 +1,4 @@
-This is the note when I am studing machine learning course from prof. Andrew Ng at [Coursera](https://www.coursera.com). I strongly recommend you to learn this course if you want to open the door of AI, the technology which would change the world as well. 
+This is the note when I am studing machine learning course from prof. Andrew Ng at [Coursera](https://www.coursera.org). I strongly recommend you to learn this course if you want to open the door of AI, the technology which would change the world as well. 
 
 This is the part for the course in week 1. 
 
